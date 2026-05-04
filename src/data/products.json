@@ -1,0 +1,56 @@
+{
+  "sectionTitle": "Kategori Produk",
+  "sectionSubtitle": "Solusi visual branding lengkap untuk kebutuhan bisnis Anda",
+  "categories": [
+    {
+      "id": "luminous-signage",
+      "name": "Luminous Signage (Neon Box & Letter Box)",
+      "description": "Identitas brand yang elegan dengan pendar cahaya yang sophisticated. Rangka utama besi, cover akrilik presisi CNC. Pencahayaan LED internal yang merata.",
+      "image": "/images/products/neon-box.png",
+      "startingPrice": "Harga Kustom",
+      "features": ["Besi & Akrilik CNC", "LED Merata", "Static / Nyala"],
+      "badge": "Fast-Track",
+      "sla": true
+    },
+    {
+      "id": "neon-flex",
+      "name": "Premium Neon Flex Custom",
+      "description": "Solusi visual kontemporer yang menggabungkan fleksibilitas garis dengan kecerahan maksimal. Ideal untuk signage interior komersial, homestay, hingga kafe.",
+      "image": "/images/products/huruf-timbul.png",
+      "startingPrice": "Harga Kustom",
+      "features": ["Modul Silikon", "Jalur Kabel Tersembunyi", "Anti Redup"],
+      "badge": "Premium",
+      "sla": true
+    },
+    {
+      "id": "digital-board",
+      "name": "Digital Information Board",
+      "description": "Jam Masjid & Running Text. Penyampaian informasi real-time yang fungsional sekaligus estetis. Modul panel LED high-brightness.",
+      "image": "/images/products/plang-nama.png",
+      "startingPrice": "Harga Kustom",
+      "features": ["High-Brightness LED", "Frame Kokoh", "Fungsional & Estetis"],
+      "badge": null,
+      "sla": true
+    },
+    {
+      "id": "outdoor-signage",
+      "name": "Heavy-Duty Outdoor Signage",
+      "description": "Billboard & Reklame. Dominasi visual berskala besar untuk lanskap urban. Dibuat dengan perhitungan struktur yang matang untuk durabilitas jangka panjang.",
+      "image": "/images/products/banner.png",
+      "startingPrice": "Harga Kustom",
+      "features": ["Heavy-Duty", "Anti-Karat", "Cetak Resolusi Tinggi"],
+      "badge": "Large Scale",
+      "sla": false
+    },
+    {
+      "id": "custom-craft",
+      "name": "Precision Merchandise & Custom Craft",
+      "description": "Kebutuhan suvenir korporat, merchandise, hingga pajangan kustom. Dipotong dan diukir presisi menggunakan CNC Router/Laser.",
+      "image": "/images/products/sticker-wrapping.png",
+      "startingPrice": "Harga Kustom",
+      "features": ["Akrilik & Kayu", "CNC Router/Laser", "Grafir Presisi"],
+      "badge": null,
+      "sla": false
+    }
+  ]
+}

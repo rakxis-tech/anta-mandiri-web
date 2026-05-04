@@ -1,0 +1,38 @@
+{
+  "sectionTitle": "Apa Kata Mereka?",
+  "sectionSubtitle": "Kepuasan pelanggan adalah prioritas utama kami",
+  "items": [
+    {
+      "id": 1,
+      "name": "Bapak Ahmad",
+      "role": "Pemilik Toko Elektronik",
+      "avatar": "👤",
+      "rating": 5,
+      "text": "Luar biasa! Pagi saya order neon box custom, sore sudah terpasang di toko. Kualitasnya juga mantap, LED-nya terang dan rata."
+    },
+    {
+      "id": 2,
+      "name": "Ibu Sari",
+      "role": "Pengurus Masjid Al-Ikhlas",
+      "avatar": "👤",
+      "rating": 5,
+      "text": "Plang nama masjid kami dibuatkan dengan sangat rapi dan elegan. Proses cepat, harga bersahabat. Jazakallah khair."
+    },
+    {
+      "id": 3,
+      "name": "Pak Dedi",
+      "role": "Manager Marketing PT. Maju Jaya",
+      "avatar": "👤",
+      "rating": 5,
+      "text": "Untuk kebutuhan branding kantor cabang kami, Anta Mandiri selalu jadi pilihan. Konsisten cepat dan berkualitas di setiap project."
+    },
+    {
+      "id": 4,
+      "name": "Mas Rizky",
+      "role": "Owner Kedai Kopi",
+      "avatar": "👤",
+      "rating": 5,
+      "text": "Dari neon box sampai sticker etalase, semua dikerjakan Anta Mandiri. Hasilnya kece banget, pelanggan jadi gampang nemuin kedai saya."
+    }
+  ]
+}

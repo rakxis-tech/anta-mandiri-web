@@ -1,0 +1,39 @@
+{
+  "name": "Anta Mandiri Advertising",
+  "tagline": "Precision in Design. Speed in Execution.",
+  "whatsapp": "628888295582",
+  "whatsappDisplay": "+62 88 8829 5582",
+  "whatsappMessage": "Halo Bapak Ardi Eka Pandawa, saya tertarik berdiskusi tentang project visual branding dengan Anta Mandiri Advertising.",
+  "contactPerson": "Ardi Eka Pandawa",
+  "email": "info@antamandiri.com",
+  "phone": "+62 88 8829 5582",
+  "address": "Workshop Anta Mandiri, Jl. Ujung Harapan No. 70/72, Kota Cirebon, Jawa Barat",
+  "operatingHours": "Senin - Sabtu, 08:00 - 17:00 WIB",
+  "socialMedia": {
+    "instagram": "https://instagram.com/antamandiri",
+    "facebook": "https://facebook.com/antamandiri",
+    "tiktok": "https://tiktok.com/@antamandiri"
+  },
+  "usps": [
+    {
+      "icon": "💎",
+      "title": "Material Premium",
+      "description": "Akrilik grade premium (transmisi cahaya optimal dan tidak menguning), kayu solid pilihan, dan rangka besi kokoh struktural."
+    },
+    {
+      "icon": "🎯",
+      "title": "Teknologi Presisi",
+      "description": "Pemotongan dan pembentukan menggunakan mesin CNC Router untuk tepi halus, transisi seamless, dan akurasi absolut."
+    },
+    {
+      "icon": "📦",
+      "title": "Keamanan Ekspedisi",
+      "description": "Pengiriman menggunakan proteksi Packing Box Kayu (wooden crate) untuk memastikan produk tiba dalam kondisi sempurna."
+    },
+    {
+      "icon": "⚡",
+      "title": "Pesan Pagi, Pasang Sore",
+      "description": "SLA Fast-Track Execution untuk dimensi standar. Order sebelum jam 12 siang, kami pasang di hari yang sama."
+    }
+  ]
+}
