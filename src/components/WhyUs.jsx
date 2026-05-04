@@ -4,7 +4,7 @@ export default function WhyUs() {
   return (
     <section id="why-us" className="section why-us" aria-label="Mengapa Memilih Kami">
       <div className="watermark-logo">
-        <img src="/images/logo-mark-transparent.png" alt="" aria-hidden="true" />
+        <img src="/images/logo-new-transparent.png" alt="" aria-hidden="true" />
       </div>
       <div className="container">
         <div className="section-header">

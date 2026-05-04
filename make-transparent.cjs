@@ -2,8 +2,7 @@ const Jimp = require('jimp');
 
 async function makeTransparent() {
   const images = [
-    { in: 'public/images/logo-premium-1.jpg', out: 'public/images/logo-premium-transparent.png' },
-    { in: 'public/images/logo-premium-2.jpg', out: 'public/images/logo-mark-transparent.png' }
+    { in: 'public/images/logo-new.png', out: 'public/images/logo-new-transparent.png' }
   ];
   
   for (const img of images) {

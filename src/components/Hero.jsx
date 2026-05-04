@@ -17,7 +17,7 @@ export default function Hero() {
         </div>
 
         <div className="hero-logo-wrapper animate-fade-in-up">
-          <img src="/images/logo-premium-transparent.png" alt="Anta Mandiri Advertising" className="hero-main-logo" />
+          <img src="/images/logo-new-transparent.png" alt="Anta Mandiri Advertising" className="hero-main-logo" />
         </div>
 
         <h1 className="hero-title animate-fade-in-up delay-1">
