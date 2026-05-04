@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { createPortal } from 'react-dom';
 import company from '../data/company.json';
 
 export default function ProductCard({ product }) {
@@ -68,15 +69,32 @@ export default function ProductCard({ product }) {
         </div>
       </div>
 
-      {isPreviewOpen && (
+      {isPreviewOpen && createPortal(
         <div className="preview-modal-overlay" onClick={() => setIsPreviewOpen(false)}>
           <div className="preview-modal-content" onClick={(e) => e.stopPropagation()}>
             <button className="preview-modal-close" onClick={() => setIsPreviewOpen(false)} aria-label="Tutup Preview">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
             </button>
             <img src={images[safeIdx]} alt={`Preview ${product.name}`} className="preview-modal-image" />
+            
+            {images.length > 1 && (
+              <>
+                <button className="preview-nav preview-prev" onClick={prevImage} aria-label="Sebelumnya">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                </button>
+                <button className="preview-nav preview-next" onClick={nextImage} aria-label="Selanjutnya">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </button>
+                <div className="preview-indicators">
+                  {images.map((_, i) => (
+                    <span key={i} className={`preview-indicator ${i === safeIdx ? 'active' : ''}`} />
+                  ))}
+                </div>
+              </>
+            )}
           </div>
-        </div>
+        </div>,
+        document.body
       )}
     </article>
   );
