@@ -3,6 +3,7 @@ import company from '../data/company.json';
 
 export default function ProductCard({ product }) {
   const [currentIdx, setCurrentIdx] = useState(0);
+  const [isPreviewOpen, setIsPreviewOpen] = useState(false);
   
   const images = product.images && product.images.length > 0 ? product.images : [product.image];
   const waLink = `https://wa.me/${company.whatsapp}?text=${encodeURIComponent(`Halo, saya tertarik dengan produk ${product.name}. Bisa info lebih lanjut?`)}`;
@@ -25,7 +26,7 @@ export default function ProductCard({ product }) {
       {product.sla && (
         <span className="product-card-sla">⚡ Express</span>
       )}
-      <div className="product-card-image-wrapper">
+      <div className="product-card-image-wrapper" onClick={() => setIsPreviewOpen(true)}>
         <img
           className="product-card-image"
           src={images[safeIdx]}
@@ -66,6 +67,17 @@ export default function ProductCard({ product }) {
           </a>
         </div>
       </div>
+
+      {isPreviewOpen && (
+        <div className="preview-modal-overlay" onClick={() => setIsPreviewOpen(false)}>
+          <div className="preview-modal-content" onClick={(e) => e.stopPropagation()}>
+            <button className="preview-modal-close" onClick={() => setIsPreviewOpen(false)} aria-label="Tutup Preview">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+            </button>
+            <img src={images[safeIdx]} alt={`Preview ${product.name}`} className="preview-modal-image" />
+          </div>
+        </div>
+      )}
     </article>
   );
 }
