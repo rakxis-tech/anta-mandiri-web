@@ -3,11 +3,10 @@
   "sectionSubtitle": "Solusi visual branding lengkap untuk kebutuhan bisnis Anda",
   "categories": [
     {
-      "id": "luminous-signage",
-      "name": "Luminous Signage (Neon Box & Letter Box)",
+      "id": "neon-box-letter-box",
+      "name": "Neon Box & Letter Box",
       "description": "Identitas brand yang elegan dengan pendar cahaya yang sophisticated. Rangka utama besi, cover akrilik presisi CNC. Pencahayaan LED internal yang merata.",
-      "image": "/images/products/luminous-signage/1.jpeg",
-      "startingPrice": "Harga Kustom",
+      "image": "/images/products/neon-box-letter-box/1.jpeg",
       "features": [
         "Besi & Akrilik CNC",
         "LED Merata",
@@ -16,14 +15,14 @@
       "badge": "Fast-Track",
       "sla": true,
       "images": [
-        "/images/products/luminous-signage/1.jpeg",
-        "/images/products/luminous-signage/2.jpeg",
-        "/images/products/luminous-signage/3.jpeg",
-        "/images/products/luminous-signage/4.jpeg",
-        "/images/products/luminous-signage/5.jpeg",
-        "/images/products/luminous-signage/6.jpeg",
-        "/images/products/luminous-signage/7.jpeg",
-        "/images/products/luminous-signage/8.jpeg"
+        "/images/products/neon-box-letter-box/1.jpeg",
+        "/images/products/neon-box-letter-box/2.jpeg",
+        "/images/products/neon-box-letter-box/3.jpeg",
+        "/images/products/neon-box-letter-box/4.jpeg",
+        "/images/products/neon-box-letter-box/5.jpeg",
+        "/images/products/neon-box-letter-box/6.jpeg",
+        "/images/products/neon-box-letter-box/7.jpeg",
+        "/images/products/neon-box-letter-box/8.jpeg"
       ]
     },
     {
@@ -31,7 +30,6 @@
       "name": "Premium Neon Flex Custom",
       "description": "Solusi visual kontemporer yang menggabungkan fleksibilitas garis dengan kecerahan maksimal. Ideal untuk signage interior komersial, homestay, hingga kafe.",
       "image": "/images/products/neon-flex/1.jpeg",
-      "startingPrice": "Harga Kustom",
       "features": [
         "Modul Silikon",
         "Jalur Kabel Tersembunyi",
@@ -45,11 +43,10 @@
       ]
     },
     {
-      "id": "digital-board",
-      "name": "Digital Information Board",
+      "id": "running-text-jam-masjid",
+      "name": "Running Text dan Jam Masjid Akrilik Custom",
       "description": "Jam Masjid & Running Text. Penyampaian informasi real-time yang fungsional sekaligus estetis. Modul panel LED high-brightness.",
-      "image": "/images/products/digital-board/1.jpeg",
-      "startingPrice": "Harga Kustom",
+      "image": "/images/products/running-text-jam-masjid/1.jpeg",
       "features": [
         "High-Brightness LED",
         "Frame Kokoh",
@@ -58,21 +55,19 @@
       "badge": null,
       "sla": true,
       "images": [
-        "/images/products/digital-board/1.jpeg",
-        "/images/products/digital-board/2.jpeg",
-        "/images/products/digital-board/3.jpeg",
-        "/images/products/digital-board/4.jpeg",
-        "/images/products/digital-board/5.jpeg",
-        "/images/products/digital-board/6.jpeg",
-        "/images/products/digital-board/7.jpeg"
+        "/images/products/running-text-jam-masjid/1.jpeg",
+        "/images/products/running-text-jam-masjid/2.jpeg",
+        "/images/products/running-text-jam-masjid/3.jpeg",
+        "/images/products/running-text-jam-masjid/4.jpeg",
+        "/images/products/running-text-jam-masjid/5.jpeg",
+        "/images/products/running-text-jam-masjid/6.jpeg"
       ]
     },
     {
-      "id": "outdoor-signage",
-      "name": "Heavy-Duty Outdoor Signage",
+      "id": "billboard-reklame",
+      "name": "Billboard & Reklame",
       "description": "Billboard & Reklame. Dominasi visual berskala besar untuk lanskap urban. Dibuat dengan perhitungan struktur yang matang untuk durabilitas jangka panjang.",
-      "image": "/images/products/outdoor-signage/1.jpeg",
-      "startingPrice": "Harga Kustom",
+      "image": "/images/products/billboard-reklame/1.jpeg",
       "features": [
         "Heavy-Duty",
         "Anti-Karat",
@@ -81,9 +76,9 @@
       "badge": "Large Scale",
       "sla": false,
       "images": [
-        "/images/products/outdoor-signage/1.jpeg",
-        "/images/products/outdoor-signage/2.jpeg",
-        "/images/products/outdoor-signage/3.png"
+        "/images/products/billboard-reklame/1.jpeg",
+        "/images/products/billboard-reklame/2.jpeg",
+        "/images/products/billboard-reklame/3.png"
       ]
     },
     {
@@ -91,7 +86,6 @@
       "name": "Precision Merchandise & Custom Craft",
       "description": "Kebutuhan suvenir korporat, merchandise, hingga pajangan kustom. Dipotong dan diukir presisi menggunakan CNC Router/Laser.",
       "image": "/images/products/custom-craft/1.jpeg",
-      "startingPrice": "Harga Kustom",
       "features": [
         "Akrilik & Kayu",
         "CNC Router/Laser",
