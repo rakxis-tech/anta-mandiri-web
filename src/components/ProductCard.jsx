@@ -14,8 +14,10 @@ export default function ProductCard({ product }) {
 
   const prevImage = (e) => {
     e.stopPropagation();
-    setCurrentIdx((prev) => (prev === 0 ? images.length - 1 : prev - 1));
+    setCurrentIdx((prev) => (prev <= 0 ? images.length - 1 : prev - 1));
   };
+
+  const safeIdx = currentIdx >= images.length ? 0 : currentIdx;
 
   return (
     <article className="product-card" id={`product-${product.id}`}>
@@ -26,7 +28,7 @@ export default function ProductCard({ product }) {
       <div className="product-card-image-wrapper">
         <img
           className="product-card-image"
-          src={images[currentIdx]}
+          src={images[safeIdx]}
           alt={product.name}
           loading="lazy"
           width="400"
@@ -43,7 +45,7 @@ export default function ProductCard({ product }) {
             </button>
             <div className="inline-indicators">
               {images.map((_, i) => (
-                <span key={i} className={`inline-indicator ${i === currentIdx ? 'active' : ''}`} />
+                <span key={i} className={`inline-indicator ${i === safeIdx ? 'active' : ''}`} />
               ))}
             </div>
           </>
