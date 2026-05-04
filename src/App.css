@@ -280,11 +280,11 @@
 }
 .cta-button {
   display: inline-flex; align-items: center; gap: var(--space-3);
-  background: var(--color-accent-green); color: white;
+  background: var(--color-accent-green); color: #000000;
   padding: var(--space-5) var(--space-10);
   border-radius: var(--radius-full); font-size: var(--text-xl);
   font-weight: 700; transition: all var(--transition-base);
-  box-shadow: 0 0 30px rgba(37,211,102,0.3);
+  box-shadow: 0 0 30px rgba(255,255,255,0.2);
 }
 .cta-button:hover { transform: translateY(-3px) scale(1.03); box-shadow: 0 0 50px rgba(37,211,102,0.4); }
 .cta-note {
@@ -304,7 +304,7 @@
   transition: all var(--transition-base); animation: float 3s ease-in-out infinite;
 }
 .fab-wa:hover { transform: scale(1.1); box-shadow: 0 6px 25px rgba(37,211,102,0.5); }
-.fab-wa svg { width: 32px; height: 32px; fill: white; }
+.fab-wa svg { width: 32px; height: 32px; fill: #000000; }
 
 /* ============================================
    FOOTER
