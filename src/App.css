@@ -85,6 +85,7 @@
 .hero-subtitle {
   font-size: var(--text-lg); color: var(--color-text-secondary);
   line-height: 1.7; margin-bottom: var(--space-8); max-width: 520px; margin-inline: auto;
+  white-space: pre-line;
 }
 .hero-cta-group { display: flex; flex-direction: column; gap: var(--space-3); align-items: center; }
 .hero-cta-primary {

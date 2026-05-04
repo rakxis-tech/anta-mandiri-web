@@ -1,4 +1,5 @@
 import company from '../data/company.json';
+import productsData from '../data/products.json';
 
 export default function Footer() {
   const year = new Date().getFullYear();
@@ -16,12 +17,11 @@ export default function Footer() {
           {/* Produk */}
           <div>
             <h3 className="footer-heading">Produk</h3>
-            <a href="#produk" className="footer-link">Neon Box</a>
-            <a href="#produk" className="footer-link">Huruf Timbul</a>
-            <a href="#produk" className="footer-link">Plang Nama</a>
-            <a href="#produk" className="footer-link">Spanduk & Banner</a>
-            <a href="#produk" className="footer-link">Sticker & Wrapping</a>
-            <a href="#produk" className="footer-link">X-Banner</a>
+            <div className="footer-links" style={{ display: 'flex', flexDirection: 'column' }}>
+              {productsData.categories.map((product) => (
+                <a key={product.id} href={`#product-${product.id}`} className="footer-link">{product.name}</a>
+              ))}
+            </div>
           </div>
 
           {/* Kontak */}
