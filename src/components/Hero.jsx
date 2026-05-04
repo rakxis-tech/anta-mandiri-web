@@ -16,6 +16,10 @@ export default function Hero() {
           {hero.ctaSubtext}
         </div>
 
+        <div className="hero-logo-wrapper animate-fade-in-up">
+          <img src="/images/logo-premium-transparent.png" alt="Anta Mandiri Advertising" className="hero-main-logo" />
+        </div>
+
         <h1 className="hero-title animate-fade-in-up delay-1">
           <span className="hero-title-accent">{hero.headline}</span>
         </h1>

@@ -27,10 +27,12 @@
 }
 .navbar-cta {
   display: inline-flex; align-items: center; gap: var(--space-2);
-  background: var(--gradient-accent); color: white;
+  background: rgba(255, 255, 255, 0.08); color: var(--color-text-primary);
+  border: 1px solid var(--color-border-light);
   padding: var(--space-2) var(--space-5);
   border-radius: var(--radius-full); font-size: var(--text-sm);
-  font-weight: 600; transition: all var(--transition-base);
+  font-weight: 500; transition: all var(--transition-base);
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
 }
 .navbar-cta:hover { transform: scale(1.05); box-shadow: var(--shadow-glow-red); }
 
@@ -65,6 +67,13 @@
   width: 8px; height: 8px; background: var(--color-accent-red);
   border-radius: var(--radius-full); animation: pulse 1.5s ease-in-out infinite;
 }
+.hero-logo-wrapper {
+  display: flex; justify-content: center; margin-bottom: var(--space-6);
+}
+.hero-main-logo {
+  height: 120px; width: auto; object-fit: contain;
+  filter: drop-shadow(0 0 20px rgba(255,255,255,0.1));
+}
 .hero-title {
   font-family: var(--font-display); font-size: var(--text-hero);
   font-weight: 900; line-height: 1.1; margin-bottom: var(--space-4);
@@ -81,13 +90,15 @@
 .hero-cta-group { display: flex; flex-direction: column; gap: var(--space-3); align-items: center; }
 .hero-cta-primary {
   display: inline-flex; align-items: center; gap: var(--space-3);
-  background: var(--gradient-accent); color: white;
+  background: rgba(255, 255, 255, 0.15); color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.3);
   padding: var(--space-4) var(--space-8);
   border-radius: var(--radius-full); font-size: var(--text-lg);
-  font-weight: 700; transition: all var(--transition-base);
-  box-shadow: var(--shadow-glow-red);
+  font-weight: 600; transition: all var(--transition-base);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
 }
-.hero-cta-primary:hover { transform: translateY(-2px) scale(1.03); box-shadow: 0 0 50px rgba(233,69,96,0.4); }
+.hero-cta-primary:hover { transform: translateY(-2px) scale(1.02); background: rgba(255, 255, 255, 0.2); border-color: rgba(255, 255, 255, 0.4); box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4); }
 .hero-cta-secondary {
   font-size: var(--text-sm); color: var(--color-text-muted);
   display: flex; align-items: center; gap: var(--space-2);
@@ -202,7 +213,13 @@
 /* ============================================
    WHY US
    ============================================ */
-.why-us { background: var(--color-bg-secondary); }
+.why-us { background: var(--color-bg-secondary); position: relative; overflow: hidden; }
+.watermark-logo {
+  position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+  width: 100%; max-width: 800px; opacity: 0.03; pointer-events: none; z-index: 0;
+}
+.watermark-logo img { width: 100%; height: auto; object-fit: contain; }
+.why-us .container { position: relative; z-index: var(--z-base); }
 .why-us-grid {
   display: grid; grid-template-columns: 1fr; gap: var(--space-6);
 }
@@ -280,13 +297,15 @@
 }
 .cta-button {
   display: inline-flex; align-items: center; gap: var(--space-3);
-  background: var(--color-accent-green); color: #000000;
+  background: rgba(255, 255, 255, 0.08); color: var(--color-text-primary);
+  border: 1px solid var(--color-border-light);
   padding: var(--space-5) var(--space-10);
   border-radius: var(--radius-full); font-size: var(--text-xl);
-  font-weight: 700; transition: all var(--transition-base);
-  box-shadow: 0 0 30px rgba(255,255,255,0.2);
+  font-weight: 600; transition: all var(--transition-base);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
 }
-.cta-button:hover { transform: translateY(-3px) scale(1.03); box-shadow: 0 0 50px rgba(37,211,102,0.4); }
+.cta-button:hover { transform: translateY(-3px) scale(1.02); background: rgba(255, 255, 255, 0.12); border-color: rgba(255, 255, 255, 0.3); box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4); }
 .cta-note {
   margin-top: var(--space-4); font-size: var(--text-sm);
   color: var(--color-text-muted);

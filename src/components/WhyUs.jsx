@@ -2,7 +2,10 @@ import company from '../data/company.json';
 
 export default function WhyUs() {
   return (
-    <section id="keunggulan" className="section why-us" aria-labelledby="whyus-title">
+    <section id="why-us" className="section why-us" aria-label="Mengapa Memilih Kami">
+      <div className="watermark-logo">
+        <img src="/images/logo-mark-transparent.png" alt="" aria-hidden="true" />
+      </div>
       <div className="container">
         <div className="section-header">
           <h2 className="section-title" id="whyus-title">Mengapa Kami?</h2>

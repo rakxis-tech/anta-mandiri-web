@@ -9,7 +9,7 @@ export default function Footer() {
         <div className="footer-grid">
           {/* Brand */}
           <div>
-            <img src="/images/logo-dark.jpg" alt="Anta Mandiri Advertising" style={{ height: '40px', width: 'auto', objectFit: 'contain', marginBottom: 'var(--space-3)' }} />
+            <img src="/images/logo-premium-transparent.png" alt="Anta Mandiri Advertising" style={{ height: '45px', width: 'auto', objectFit: 'contain', marginBottom: 'var(--space-4)' }} />
             <p className="footer-brand-desc">{company.tagline}</p>
           </div>
 
