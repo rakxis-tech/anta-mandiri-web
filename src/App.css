@@ -135,64 +135,6 @@
 .usp-banner-item span { color: var(--color-text-secondary); }
 
 /* ============================================
-   LIGHTBOX CAROUSEL
-   ============================================ */
-.lightbox-overlay {
-  position: fixed; top: 0; left: 0; right: 0; bottom: 0;
-  background: rgba(0, 0, 0, 0.6); z-index: 9999;
-  display: flex; align-items: center; justify-content: center;
-  backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
-  animation: fadeIn 0.3s ease;
-}
-@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
-
-.lightbox-close {
-  position: absolute; top: var(--space-4); right: var(--space-4);
-  background: rgba(255, 255, 255, 0.1); border: none; color: white;
-  width: 44px; height: 44px; border-radius: var(--radius-full);
-  display: flex; align-items: center; justify-content: center;
-  cursor: pointer; z-index: 10000; transition: all var(--transition-base);
-}
-.lightbox-close:hover { background: rgba(255, 255, 255, 0.2); transform: scale(1.1); }
-.lightbox-content {
-  position: relative; width: 100%; max-width: 800px;
-  display: flex; align-items: center; justify-content: center;
-  padding: var(--space-4);
-}
-.lightbox-image-container {
-  position: relative; width: 100%;
-  display: flex; flex-direction: column; align-items: center;
-  background: var(--color-bg-primary); padding: var(--space-2);
-  border-radius: var(--radius-xl); border: 1px solid var(--color-border);
-  box-shadow: var(--shadow-2xl);
-}
-.lightbox-image {
-  width: 100%; max-height: 70vh; object-fit: contain;
-  border-radius: var(--radius-lg);
-}
-.lightbox-counter {
-  margin-top: var(--space-3); color: var(--color-text-secondary);
-  font-size: var(--text-sm); letter-spacing: 0.1em; padding-bottom: var(--space-2);
-}
-.lightbox-nav {
-  position: absolute; top: 50%; transform: translateY(-50%);
-  background: rgba(0, 0, 0, 0.5); border: 1px solid rgba(255, 255, 255, 0.2); color: white;
-  width: 44px; height: 44px; border-radius: var(--radius-full);
-  display: flex; align-items: center; justify-content: center;
-  cursor: pointer; z-index: 10000; transition: all var(--transition-base);
-  backdrop-filter: blur(4px);
-}
-.lightbox-nav:hover { background: rgba(0, 0, 0, 0.8); transform: translateY(-50%) scale(1.1); }
-.lightbox-prev { left: var(--space-4); }
-.lightbox-next { right: var(--space-4); }
-
-@media (max-width: 768px) {
-  .lightbox-nav { width: 40px; height: 40px; }
-  .lightbox-prev { left: var(--space-2); }
-  .lightbox-next { right: var(--space-2); }
-}
-
-/* ============================================
    PRODUCT CATALOG
    ============================================ */
 .product-catalog { background: var(--color-bg-primary); }
@@ -219,14 +161,6 @@
   transition: transform 0.5s ease;
 }
 .product-card:hover .product-card-image { transform: scale(1.05); }
-.product-card-hover-overlay {
-  position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
-  width: 48px; height: 48px; border-radius: 50%;
-  background: rgba(0, 0, 0, 0.6); display: flex; align-items: center; justify-content: center;
-  color: white; opacity: 0; transition: all var(--transition-base); pointer-events: none;
-  backdrop-filter: blur(4px);
-}
-.product-card-image-wrapper:hover .product-card-hover-overlay { opacity: 1; }
 
 .inline-nav {
   position: absolute; top: 50%; transform: translateY(-50%);
